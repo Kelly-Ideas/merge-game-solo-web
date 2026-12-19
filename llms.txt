@@ -1,0 +1,102 @@
+# Inwater (У воді)
+
+> A free merge game with living water physics: drop sea creatures, merge matching ones and dive from a sunny reef to the glowing deep. No ads, no accounts, works offline, 11 languages. Made by Kelly Ideas.
+
+Inwater is a 2D physics merge game: drop sea creatures into the water, merge two (or three) of a kind into a bigger one, and grow up to the biggest creature of each world. Four worlds take you from a sunny tropical reef to the glowing deep sea. The Ukrainian name is «У воді».
+
+- Play free in any web browser: https://kelly-ideas.github.io/merge-game-solo-web/
+- Android: coming to Google Play (package io.github.kellyideas.microwater)
+- Price: free. No ads, no in-app purchases.
+- Privacy: no accounts, no analytics, no data collected; scores stay on the device.
+- Works offline once loaded.
+- Languages: English, Ukrainian, Spanish, Portuguese, French, German, Chinese, Hindi, Arabic, Indonesian and Japanese.
+- Live music: Every sound in the game is a note in the world’s song. The tempo follows your play, and big merges bring in new parts.
+- Audience: everyone, families with children; no violence, nothing scary, real facts about sea life.
+
+## How to play
+
+1. Drop: Pick a creature and drop it into the water: a dotted line shows where it lands.
+2. Merge: When two of a kind touch, they merge into a bigger one and you score points.
+3. Grow: Keep merging, from a tiny fish egg to the biggest creature in the world.
+
+## Worlds
+
+### Tropical Reef (Тропічний риф)
+
+Depth −12 m. A warm, shallow sea where corals build whole cities for fish, crabs and jellyfish. Here you don’t just drop creatures: you fire them like a slingshot.
+
+- Slingshot: Pull back, aim, let go
+- Hybrids: Three of a kind make a hybrid
+- Shake bonus: The pile hops and reshuffles
+- Ripple: Every merge lifts its neighbours
+- Song: Sunny marimba and brushed drums
+- Unlock: Open from your first game
+- Creatures, smallest to biggest: Fish Egg → Pearl → Shell → Starfish → Little Crab → Jellyfish → Octopus → Mini Reef
+
+### Misty Lake (Озерна заводь)
+
+A fresh-water side trip. A quiet freshwater pond with water lilies, frogs and turtles. The water is calm, so everything sinks slowly and softly.
+
+- Drop: A dotted line shows where it lands
+- Pairs: Two of a kind make one bigger
+- Whirlpool bonus: The pond sorts everyone by size
+- Hungry Crocodile: Feed it what it asks for: +200
+- Song: Hazy electric piano and reed breeze
+- Unlock: Opens at 10,000 points on the Reef
+- Creatures, smallest to biggest: Tadpole → Pond Snail → Baby Koi → Water Lily → Pond Frog → Crayfish → Pond Turtle → Lily Island
+
+### Treasure Cove (Бухта скарбів)
+
+Depth −40 m. A sunken ship has spilled its treasure across the cove floor. Gold is heavy, and a shark nearby loves diamonds too.
+
+- Heavy gold: Treasure sinks fast
+- Magnet bonus: Each piece is pulled to its twin
+- Bandit Shark: Tap it to make it drop the Diamond
+- Jackpot: Two chests, a coin fountain: +500
+- Song: A ship’s jig: harp, frame drum, tin whistle
+- Unlock: Opens at 20,000 points on the Reef
+- Creatures, smallest to biggest: Gold Coin → Ruby Drop → Diamond → Diamond Ring → Golden Key → Jeweled Goblet → Crown → Golden Anchor → Treasure Chest
+
+### Glow Abyss (Сяйво глибин)
+
+Depth −1,000 m. Thousands of metres down, where sunlight never reaches. Here the creatures make their own light: to find each other, lure prey or hide.
+
+- Threes only: Only three of a kind merge
+- Flare bonus: 10 seconds of light: pairs merge too
+- Anglerfish: Dazzle it with a tap: +150
+- Giant Squid: Make one and the deep lights up: +500
+- Song: Glassy bells in the deep quiet
+- Unlock: Opens at 30,000 points in Treasure Cove
+- Creatures, smallest to biggest: Plankton Spark → Glow Shrimp → Firefly Squid → Comb Jelly → Lanternfish → Sea Angel → Vampire Squid → Dumbo Octopus → Glowing Giant Squid
+
+## Visitors
+
+Surprise visitors show up in the middle of a round. Tap a card to see what happens.
+
+- Hungry Crocodile (Misty Lake, +200): Peeks in from the side, jaws open, and shows who it wants. Drop exactly that one and get a bigger creature back.
+- Bandit Shark (Treasure Cove, 💎): Lurks for diamonds. Tap it and, dizzy, it drops its loot.
+- Gift turtle (Treasure Cove, +250): Swims by with a bubble of coins. Tap it in time!
+- Anglerfish (Glow Abyss, +150): Dangles its lure and pulls the little ones in. Dazzle it before it gulps one.
+- Lantern Jelly (Glow Abyss, +250): Drifts up now and then with a glowing orb. Tap it or the orb.
+
+## Real facts in the game
+
+- Octopus: An octopus has three hearts and blue blood.
+- Starfish: A starfish has no brain and no blood, but it can regrow a lost arm.
+- Baby Koi: From its scales, a koi named Hanako was judged to be over 200 years old.
+- Pond Frog: Frogs don’t drink with their mouths: they soak up water through their skin.
+- Diamond: Most diamonds formed over a billion years ago, deep underground.
+- Treasure Chest: Real pirates rarely buried treasure: they usually shared and spent it fast.
+- Dumbo Octopus: Lives deeper than any other octopus and swims by flapping its ear-like fins.
+- Giant Squid: A giant squid’s eyes are as big as dinner plates.
+
+## Pages
+
+- [About the game, English](https://kelly-ideas.github.io/merge-game-solo-web/landing-en.html)
+- [Про гру українською](https://kelly-ideas.github.io/merge-game-solo-web/landing.html)
+- [Play in the browser](https://kelly-ideas.github.io/merge-game-solo-web/)
+- [Privacy policy](https://kelly-ideas.github.io/merge-game-solo-web/privacy.html)
+
+## Contact
+
+Kelly Ideas: kellyideas.team@gmail.com
